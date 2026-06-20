@@ -1,0 +1,24 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller
+build/
+dist/
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+Thumbs.db
+.DS_Store
